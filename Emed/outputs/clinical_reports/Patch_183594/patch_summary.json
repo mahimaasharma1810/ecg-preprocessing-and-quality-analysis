@@ -1,0 +1,3013 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-06-08T03:26:18.563846+00:00",
+  "patch_id": "Patch_183594",
+  "patient_id": "ECG-183594",
+  "total_segments": 299,
+  "segments_succeeded": 294,
+  "segments_poor_quality": 5,
+  "segments_error": 0,
+  "worst_alert_level": "CRITICAL",
+  "any_sepsis_flag": false,
+  "heart_rate_mean_across_segments": 92.96,
+  "heart_rate_min_across_segments": 66.25,
+  "heart_rate_max_across_segments": 132.43,
+  "quality_label_counts": {
+    "FAIR": 265,
+    "GOOD": 29,
+    "POOR": 5
+  },
+  "segments": [
+    {
+      "segment": "1778744267337",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 84.62,
+      "arrhythmia_burden_pct": 3.34,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 3.34% arrhythmia burden (1 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778745753523",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.36,
+      "arrhythmia_burden_pct": 1.15,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 1.15% arrhythmia burden (5 S-beats, 13 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778746953738",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 101.21,
+      "arrhythmia_burden_pct": 1.49,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 101 bpm, TACHYCARDIC rhythm, 1.49% arrhythmia burden (8 S-beats, 13 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778748153851",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.62,
+      "arrhythmia_burden_pct": 1.46,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 1.46% arrhythmia burden (2 S-beats, 24 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778750556003",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 87.96,
+      "arrhythmia_burden_pct": 1.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 1.00% arrhythmia burden (2 S-beats, 15 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778751756422",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.9,
+      "arrhythmia_burden_pct": 0.79,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.79% arrhythmia burden (0 S-beats, 14 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778752958195",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.6,
+      "arrhythmia_burden_pct": 0.81,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 95 bpm, NORMAL rhythm, 0.81% arrhythmia burden (2 S-beats, 13 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778754158764",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.77,
+      "arrhythmia_burden_pct": 0.72,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 0.72% arrhythmia burden (4 S-beats, 9 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778756560061",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.3,
+      "arrhythmia_burden_pct": 0.85,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.85% arrhythmia burden (1 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778757761332",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.12,
+      "arrhythmia_burden_pct": 0.91,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 0.91% arrhythmia burden (3 S-beats, 13 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778758962349",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.87,
+      "arrhythmia_burden_pct": 0.67,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.67% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778760162511",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.73,
+      "arrhythmia_burden_pct": 1.2,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 1.20% arrhythmia burden (8 S-beats, 12 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778762563067",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.41,
+      "arrhythmia_burden_pct": 0.38,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 0.38% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778763763177",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.41,
+      "arrhythmia_burden_pct": 0.59,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 0.59% arrhythmia burden (1 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778764963432",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.59,
+      "arrhythmia_burden_pct": 0.74,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 0.74% arrhythmia burden (1 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778766164976",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.72,
+      "arrhythmia_burden_pct": 0.69,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.69% arrhythmia burden (4 S-beats, 8 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778768566555",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.92,
+      "arrhythmia_burden_pct": 0.98,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.98% arrhythmia burden (0 S-beats, 14 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778769766659",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 95.05,
+      "arrhythmia_burden_pct": 5.43,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 95 bpm, IRREGULAR rhythm, 5.43% arrhythmia burden (18 S-beats, 54 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778770966810",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.09,
+      "arrhythmia_burden_pct": 1.02,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 1.02% arrhythmia burden (9 S-beats, 8 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778772167312",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 84.25,
+      "arrhythmia_burden_pct": 1.17,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 1.17% arrhythmia burden (6 S-beats, 13 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778774568161",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.33,
+      "arrhythmia_burden_pct": 0.76,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 0.76% arrhythmia burden (5 S-beats, 9 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778775769284",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 83.62,
+      "arrhythmia_burden_pct": 0.55,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 0.55% arrhythmia burden (2 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778776970132",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 81.76,
+      "arrhythmia_burden_pct": 0.43,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 82 bpm, NORMAL rhythm, 0.43% arrhythmia burden (1 S-beats, 6 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778778170540",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 78.06,
+      "arrhythmia_burden_pct": 1.31,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 78 bpm, NORMAL rhythm, 1.31% arrhythmia burden (4 S-beats, 16 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778780572429",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.38,
+      "arrhythmia_burden_pct": 0.48,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 0.48% arrhythmia burden (1 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778781772464",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 83.76,
+      "arrhythmia_burden_pct": 0.3,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 0.30% arrhythmia burden (1 S-beats, 4 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778782972853",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 81.89,
+      "arrhythmia_burden_pct": 0.25,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 82 bpm, NORMAL rhythm, 0.25% arrhythmia burden (0 S-beats, 4 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778784173111",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 84.21,
+      "arrhythmia_burden_pct": 1.65,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 1.65% arrhythmia burden (9 S-beats, 18 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778786575311",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 87.14,
+      "arrhythmia_burden_pct": 0.59,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 87 bpm, NORMAL rhythm, 0.59% arrhythmia burden (1 S-beats, 9 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778787775802",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 83.2,
+      "arrhythmia_burden_pct": 0.57,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 83 bpm, NORMAL rhythm, 0.57% arrhythmia burden (0 S-beats, 9 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778788975950",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 77.35,
+      "arrhythmia_burden_pct": 0.13,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 77 bpm, NORMAL rhythm, 0.13% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778790176670",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.91,
+      "arrhythmia_burden_pct": 0.07,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 0.07% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778811887706",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.54,
+      "arrhythmia_burden_pct": 1.02,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 1.02% arrhythmia burden (1 S-beats, 14 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778813089338",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 78.51,
+      "arrhythmia_burden_pct": 1.02,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 79 bpm, NORMAL rhythm, 1.02% arrhythmia burden (5 S-beats, 10 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778814289604",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.11,
+      "arrhythmia_burden_pct": 1.19,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 79 bpm, NORMAL rhythm, 1.19% arrhythmia burden (3 S-beats, 14 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778815490123",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.61,
+      "arrhythmia_burden_pct": 1.35,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 1.35% arrhythmia burden (6 S-beats, 17 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778817891276",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 98.95,
+      "arrhythmia_burden_pct": 0.37,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 99 bpm, NORMAL rhythm, 0.37% arrhythmia burden (0 S-beats, 6 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778819263954",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.45,
+      "arrhythmia_burden_pct": 0.61,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.61% arrhythmia burden (3 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778820464460",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.1,
+      "arrhythmia_burden_pct": 0.7,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 0.70% arrhythmia burden (6 S-beats, 6 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778821665469",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.33,
+      "arrhythmia_burden_pct": 0.38,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 0.38% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778825627000",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.62,
+      "arrhythmia_burden_pct": 0.44,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 105 bpm, TACHYCARDIC rhythm, 0.44% arrhythmia burden (0 S-beats, 9 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778826827523",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.23,
+      "arrhythmia_burden_pct": 0.25,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 104 bpm, TACHYCARDIC rhythm, 0.25% arrhythmia burden (1 S-beats, 4 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778828027947",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.49,
+      "arrhythmia_burden_pct": 0.65,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 104 bpm, TACHYCARDIC rhythm, 0.65% arrhythmia burden (2 S-beats, 11 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778829229269",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 108.18,
+      "arrhythmia_burden_pct": 0.86,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 108 bpm, TACHYCARDIC rhythm, 0.86% arrhythmia burden (0 S-beats, 18 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778831630626",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 111.3,
+      "arrhythmia_burden_pct": 0.53,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 111 bpm, TACHYCARDIC rhythm, 0.53% arrhythmia burden (0 S-beats, 11 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778832831170",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 110.79,
+      "arrhythmia_burden_pct": 0.42,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 111 bpm, TACHYCARDIC rhythm, 0.42% arrhythmia burden (1 S-beats, 8 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778834031869",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 122.16,
+      "arrhythmia_burden_pct": 0.42,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 122 bpm, TACHYCARDIC rhythm, 0.42% arrhythmia burden (0 S-beats, 10 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778835233181",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 119.59,
+      "arrhythmia_burden_pct": 0.43,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 120 bpm, TACHYCARDIC rhythm, 0.43% arrhythmia burden (1 S-beats, 9 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778837633735",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 113.22,
+      "arrhythmia_burden_pct": 0.32,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 113 bpm, TACHYCARDIC rhythm, 0.32% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778838835069",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 102.25,
+      "arrhythmia_burden_pct": 0.65,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 102 bpm, TACHYCARDIC rhythm, 0.65% arrhythmia burden (1 S-beats, 12 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778840035325",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 99.99,
+      "arrhythmia_burden_pct": 0.66,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 100 bpm, NORMAL rhythm, 0.66% arrhythmia burden (2 S-beats, 11 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778841235756",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 101.42,
+      "arrhythmia_burden_pct": 0.35,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 101 bpm, TACHYCARDIC rhythm, 0.35% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778843637371",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 109.48,
+      "arrhythmia_burden_pct": 0.14,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 109 bpm, TACHYCARDIC rhythm, 0.14% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778844837922",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 111.13,
+      "arrhythmia_burden_pct": 0.23,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 111 bpm, TACHYCARDIC rhythm, 0.23% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778846038337",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 111.18,
+      "arrhythmia_burden_pct": 0.53,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 111 bpm, TACHYCARDIC rhythm, 0.53% arrhythmia burden (0 S-beats, 8 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778847238545",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 107.89,
+      "arrhythmia_burden_pct": 2.23,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 108 bpm, TACHYCARDIC rhythm, 2.23% arrhythmia burden (3 S-beats, 43 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778849639529",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 103.47,
+      "arrhythmia_burden_pct": 2.76,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 103 bpm, TACHYCARDIC rhythm, 2.76% arrhythmia burden (4 S-beats, 47 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778850840994",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 99.04,
+      "arrhythmia_burden_pct": 0.77,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 99 bpm, NORMAL rhythm, 0.77% arrhythmia burden (6 S-beats, 9 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778852041127",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 98.53,
+      "arrhythmia_burden_pct": 0.83,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 99 bpm, NORMAL rhythm, 0.83% arrhythmia burden (6 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778853241674",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 102.14,
+      "arrhythmia_burden_pct": 0.8,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 102 bpm, TACHYCARDIC rhythm, 0.80% arrhythmia burden (5 S-beats, 11 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778855643009",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.38,
+      "arrhythmia_burden_pct": 0.3,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 104 bpm, TACHYCARDIC rhythm, 0.30% arrhythmia burden (0 S-beats, 5 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778856843357",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 97.45,
+      "arrhythmia_burden_pct": 0.31,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 97 bpm, NORMAL rhythm, 0.31% arrhythmia burden (2 S-beats, 4 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778858043615",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.83,
+      "arrhythmia_burden_pct": 0.88,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 0.88% arrhythmia burden (8 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778859244179",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.08,
+      "arrhythmia_burden_pct": 1.07,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 1.07% arrhythmia burden (9 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778861644793",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 99.51,
+      "arrhythmia_burden_pct": 0.46,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 100 bpm, NORMAL rhythm, 0.46% arrhythmia burden (0 S-beats, 9 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778862846026",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.1,
+      "arrhythmia_burden_pct": 3.49,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 3.49% arrhythmia burden (10 S-beats, 43 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778864046181",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.51,
+      "arrhythmia_burden_pct": 1.18,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 1.18% arrhythmia burden (2 S-beats, 17 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778865246408",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.98,
+      "arrhythmia_burden_pct": 0.21,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 0.21% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778904426892",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.7,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778906455439",
+      "status": "LOW_QUALITY_UNCERTAIN",
+      "alert_level": null,
+      "recommended_action": null,
+      "heart_rate_mean": null,
+      "arrhythmia_burden_pct": null,
+      "quality_label": "POOR",
+      "overall_clinical_summary": "HR unknown, NORMAL rhythm, arrhythmia burden unknown, POOR signal quality, MedGemma skipped (POOR signal quality)."
+    },
+    {
+      "segment": "1778906517691",
+      "status": "LOW_QUALITY_UNCERTAIN",
+      "alert_level": null,
+      "recommended_action": null,
+      "heart_rate_mean": null,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "POOR",
+      "overall_clinical_summary": "HR unknown, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), POOR signal quality, MedGemma skipped (POOR signal quality)."
+    },
+    {
+      "segment": "1778906590462",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.41,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778906649400",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.09,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778906707432",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.39,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778906768797",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.92,
+      "arrhythmia_burden_pct": 2.08,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 2.08% arrhythmia burden (21 S-beats, 15 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778907970170",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.69,
+      "arrhythmia_burden_pct": 0.53,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 97 bpm, NORMAL rhythm, 0.53% arrhythmia burden (3 S-beats, 5 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778909225412",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 103.64,
+      "arrhythmia_burden_pct": 20.39,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 104 bpm, TACHYCARDIC rhythm, 20.39% arrhythmia burden (3 S-beats, 18 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778910587678",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.85,
+      "arrhythmia_burden_pct": 0.78,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 0.78% arrhythmia burden (5 S-beats, 9 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778911788387",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.03,
+      "arrhythmia_burden_pct": 0.93,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.93% arrhythmia burden (2 S-beats, 14 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778912988725",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.02,
+      "arrhythmia_burden_pct": 0.45,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 0.45% arrhythmia burden (1 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778914189726",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.02,
+      "arrhythmia_burden_pct": 0.72,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.72% arrhythmia burden (6 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778915390180",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 98.88,
+      "arrhythmia_burden_pct": 1.61,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 99 bpm, NORMAL rhythm, 1.61% arrhythmia burden (2 S-beats, 28 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778916590868",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.73,
+      "arrhythmia_burden_pct": 1.83,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 1.83% arrhythmia burden (6 S-beats, 24 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778917792159",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.77,
+      "arrhythmia_burden_pct": 0.6,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 105 bpm, TACHYCARDIC rhythm, 0.60% arrhythmia burden (1 S-beats, 11 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778918992723",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 106.04,
+      "arrhythmia_burden_pct": 0.59,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 106 bpm, TACHYCARDIC rhythm, 0.59% arrhythmia burden (0 S-beats, 12 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778920193122",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.66,
+      "arrhythmia_burden_pct": 0.31,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 97 bpm, NORMAL rhythm, 0.31% arrhythmia burden (1 S-beats, 5 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778921393629",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.46,
+      "arrhythmia_burden_pct": 0.73,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.73% arrhythmia burden (3 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778922594301",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.27,
+      "arrhythmia_burden_pct": 1.02,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 1.02% arrhythmia burden (3 S-beats, 15 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778923794400",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.28,
+      "arrhythmia_burden_pct": 0.11,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.11% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778924994932",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.34,
+      "arrhythmia_burden_pct": 1.91,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 1.91% arrhythmia burden (5 S-beats, 28 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778926198161",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.36,
+      "arrhythmia_burden_pct": 8.08,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 8.08% arrhythmia burden (5 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778927523931",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.97,
+      "arrhythmia_burden_pct": 0.93,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 0.93% arrhythmia burden (5 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778928724322",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.46,
+      "arrhythmia_burden_pct": 1.24,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 1.24% arrhythmia burden (9 S-beats, 13 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778929924615",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.6,
+      "arrhythmia_burden_pct": 1.16,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 1.16% arrhythmia burden (11 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778931125535",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.56,
+      "arrhythmia_burden_pct": 1.41,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 97 bpm, NORMAL rhythm, 1.41% arrhythmia burden (7 S-beats, 19 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778932326050",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.4,
+      "arrhythmia_burden_pct": 0.49,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 96 bpm, NORMAL rhythm, 0.49% arrhythmia burden (0 S-beats, 9 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778933526919",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 95.96,
+      "arrhythmia_burden_pct": 0.42,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 96 bpm, NORMAL rhythm, 0.42% arrhythmia burden (1 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778934727482",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.36,
+      "arrhythmia_burden_pct": 1.05,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 1.05% arrhythmia burden (2 S-beats, 13 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778935927878",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.53,
+      "arrhythmia_burden_pct": 0.62,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 0.62% arrhythmia burden (2 S-beats, 9 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778937128149",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.03,
+      "arrhythmia_burden_pct": 1.62,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 1.62% arrhythmia burden (10 S-beats, 17 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778938328845",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.22,
+      "arrhythmia_burden_pct": 1.31,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 1.31% arrhythmia burden (13 S-beats, 10 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778939530172",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.99,
+      "arrhythmia_burden_pct": 1.21,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 1.21% arrhythmia burden (8 S-beats, 14 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778940731564",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.19,
+      "arrhythmia_burden_pct": 0.45,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 104 bpm, TACHYCARDIC rhythm, 0.45% arrhythmia burden (3 S-beats, 6 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778941932211",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 101.0,
+      "arrhythmia_burden_pct": 0.89,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 101 bpm, TACHYCARDIC rhythm, 0.89% arrhythmia burden (1 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778943270699",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 98.48,
+      "arrhythmia_burden_pct": 0.72,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 98 bpm, NORMAL rhythm, 0.72% arrhythmia burden (1 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778944472301",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.8,
+      "arrhythmia_burden_pct": 0.73,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.73% arrhythmia burden (1 S-beats, 12 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778945672393",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 95.04,
+      "arrhythmia_burden_pct": 1.36,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 95 bpm, NORMAL rhythm, 1.36% arrhythmia burden (2 S-beats, 17 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778947221393",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.2,
+      "arrhythmia_burden_pct": 0.71,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.71% arrhythmia burden (1 S-beats, 11 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778948421613",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.93,
+      "arrhythmia_burden_pct": 0.23,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.23% arrhythmia burden (0 S-beats, 4 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778949621720",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 87.51,
+      "arrhythmia_burden_pct": 4.04,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 4.04% arrhythmia burden (0 S-beats, 55 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778950822441",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 83.52,
+      "arrhythmia_burden_pct": 1.67,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 1.67% arrhythmia burden (0 S-beats, 26 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778952023360",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.2,
+      "arrhythmia_burden_pct": 0.24,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 0.24% arrhythmia burden (1 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778953223728",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.66,
+      "arrhythmia_burden_pct": 0.78,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 0.78% arrhythmia burden (2 S-beats, 4 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778954423997",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.49,
+      "arrhythmia_burden_pct": 0.51,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.51% arrhythmia burden (2 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778955624897",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.28,
+      "arrhythmia_burden_pct": 0.71,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 0.71% arrhythmia burden (2 S-beats, 11 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778958025735",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.77,
+      "arrhythmia_burden_pct": 0.12,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 87 bpm, NORMAL rhythm, 0.12% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778959227051",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.22,
+      "arrhythmia_burden_pct": 0.33,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.33% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778960427772",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.6,
+      "arrhythmia_burden_pct": 0.44,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.44% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778961628497",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.24,
+      "arrhythmia_burden_pct": 0.51,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.51% arrhythmia burden (0 S-beats, 9 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778964031108",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.29,
+      "arrhythmia_burden_pct": 0.89,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 0.89% arrhythmia burden (0 S-beats, 15 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778965231708",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.08,
+      "arrhythmia_burden_pct": 0.12,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 0.12% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778966432294",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 81.58,
+      "arrhythmia_burden_pct": 0.19,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 82 bpm, NORMAL rhythm, 0.19% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778967633013",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 78.29,
+      "arrhythmia_burden_pct": 0.07,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 78 bpm, NORMAL rhythm, 0.07% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778970034892",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.28,
+      "arrhythmia_burden_pct": 1.11,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 79 bpm, NORMAL rhythm, 1.11% arrhythmia burden (8 S-beats, 9 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778971235311",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 82.37,
+      "arrhythmia_burden_pct": 3.13,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 82 bpm, NORMAL rhythm, 3.13% arrhythmia burden (0 S-beats, 30 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778972436020",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 75.5,
+      "arrhythmia_burden_pct": 0.07,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 76 bpm, NORMAL rhythm, 0.07% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778973636742",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 71.02,
+      "arrhythmia_burden_pct": 0.21,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 71 bpm, NORMAL rhythm, 0.21% arrhythmia burden (2 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778976039640",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 78.72,
+      "arrhythmia_burden_pct": 0.72,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 79 bpm, NORMAL rhythm, 0.72% arrhythmia burden (0 S-beats, 11 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778977239758",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 72.24,
+      "arrhythmia_burden_pct": 0.21,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 72 bpm, NORMAL rhythm, 0.21% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778978441225",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 70.12,
+      "arrhythmia_burden_pct": 0.22,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 70 bpm, NORMAL rhythm, 0.22% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778979641830",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 76.56,
+      "arrhythmia_burden_pct": 0.33,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 77 bpm, NORMAL rhythm, 0.33% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778982043107",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.18,
+      "arrhythmia_burden_pct": 0.98,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 0.98% arrhythmia burden (2 S-beats, 10 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778983243655",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.96,
+      "arrhythmia_burden_pct": 0.87,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.87% arrhythmia burden (6 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778984444231",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.0,
+      "arrhythmia_burden_pct": 1.97,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 1.97% arrhythmia burden (11 S-beats, 13 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778985657143",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 81.44,
+      "arrhythmia_burden_pct": 1.19,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 81 bpm, NORMAL rhythm, 1.19% arrhythmia burden (10 S-beats, 9 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778988057796",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 80.21,
+      "arrhythmia_burden_pct": 2.18,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 2.18% arrhythmia burden (19 S-beats, 15 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778989258072",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.81,
+      "arrhythmia_burden_pct": 1.02,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 1.02% arrhythmia burden (9 S-beats, 8 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778990458073",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.3,
+      "arrhythmia_burden_pct": 1.54,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 1.54% arrhythmia burden (5 S-beats, 20 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778991658462",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 80.3,
+      "arrhythmia_burden_pct": 0.88,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 0.88% arrhythmia burden (5 S-beats, 8 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778994059648",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.98,
+      "arrhythmia_burden_pct": 5.53,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 95 bpm, IRREGULAR rhythm, 5.53% arrhythmia burden (0 S-beats, 13 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778995259863",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.18,
+      "arrhythmia_burden_pct": 30.95,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, IRREGULAR rhythm, 30.95% arrhythmia burden (91 S-beats, 82 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778996461030",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.45,
+      "arrhythmia_burden_pct": 1.17,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 1.17% arrhythmia burden (3 S-beats, 5 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1778998069913",
+      "status": "LOW_QUALITY_UNCERTAIN",
+      "alert_level": null,
+      "recommended_action": null,
+      "heart_rate_mean": 79.73,
+      "arrhythmia_burden_pct": 15.79,
+      "quality_label": "POOR",
+      "overall_clinical_summary": "HR 80 bpm, IRREGULAR rhythm, 15.79% arrhythmia burden (1 S-beats, 20 V-beats), POOR signal quality, MedGemma skipped (POOR signal quality)."
+    },
+    {
+      "segment": "1779000470738",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.66,
+      "arrhythmia_burden_pct": 1.3,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 87 bpm, NORMAL rhythm, 1.30% arrhythmia burden (11 S-beats, 11 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779001672243",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.09,
+      "arrhythmia_burden_pct": 1.11,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 1.11% arrhythmia burden (12 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779002872772",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.36,
+      "arrhythmia_burden_pct": 0.4,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.40% arrhythmia burden (4 S-beats, 3 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779004072913",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.41,
+      "arrhythmia_burden_pct": 1.07,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 1.07% arrhythmia burden (11 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779006473570",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 111.84,
+      "arrhythmia_burden_pct": 1.97,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 112 bpm, TACHYCARDIC rhythm, 1.97% arrhythmia burden (17 S-beats, 23 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779007674012",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.36,
+      "arrhythmia_burden_pct": 0.6,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 104 bpm, TACHYCARDIC rhythm, 0.60% arrhythmia burden (8 S-beats, 4 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779008875491",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 103.66,
+      "arrhythmia_burden_pct": 1.78,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 104 bpm, TACHYCARDIC rhythm, 1.78% arrhythmia burden (14 S-beats, 21 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779010076787",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.59,
+      "arrhythmia_burden_pct": 2.57,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 97 bpm, NORMAL rhythm, 2.57% arrhythmia burden (13 S-beats, 33 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779012745067",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.47,
+      "arrhythmia_burden_pct": 0.79,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.79% arrhythmia burden (3 S-beats, 11 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779013946383",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.37,
+      "arrhythmia_burden_pct": 1.35,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 1.35% arrhythmia burden (8 S-beats, 16 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779015146865",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.37,
+      "arrhythmia_burden_pct": 0.64,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 0.64% arrhythmia burden (6 S-beats, 6 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779016347099",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 102.78,
+      "arrhythmia_burden_pct": 1.18,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 103 bpm, TACHYCARDIC rhythm, 1.18% arrhythmia burden (8 S-beats, 14 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779019142930",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 99.95,
+      "arrhythmia_burden_pct": 10.38,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 100 bpm, NORMAL rhythm, 10.38% arrhythmia burden (43 S-beats, 144 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779020343986",
+      "status": "LOW_QUALITY_UNCERTAIN",
+      "alert_level": null,
+      "recommended_action": null,
+      "heart_rate_mean": 109.07,
+      "arrhythmia_burden_pct": 17.79,
+      "quality_label": "POOR",
+      "overall_clinical_summary": "HR 109 bpm, TACHYCARDIC rhythm, 17.79% arrhythmia burden (20 S-beats, 17 V-beats), POOR signal quality, MedGemma skipped (POOR signal quality)."
+    },
+    {
+      "segment": "1779021544120",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.03,
+      "arrhythmia_burden_pct": 1.33,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 96 bpm, NORMAL rhythm, 1.33% arrhythmia burden (5 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779024888411",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.89,
+      "arrhythmia_burden_pct": 1.09,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 1.09% arrhythmia burden (11 S-beats, 9 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779027290443",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.79,
+      "arrhythmia_burden_pct": 0.69,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.69% arrhythmia burden (5 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779028490693",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.77,
+      "arrhythmia_burden_pct": 0.33,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.33% arrhythmia burden (6 S-beats, 0 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779029691082",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 100.77,
+      "arrhythmia_burden_pct": 2.59,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 101 bpm, TACHYCARDIC rhythm, 2.59% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779030891658",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.39,
+      "arrhythmia_burden_pct": 7.97,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 7.97% arrhythmia burden (41 S-beats, 92 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779033293082",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.04,
+      "arrhythmia_burden_pct": 0.39,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 104 bpm, TACHYCARDIC rhythm, 0.39% arrhythmia burden (0 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779034493498",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 97.05,
+      "arrhythmia_burden_pct": 1.74,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 97 bpm, NORMAL rhythm, 1.74% arrhythmia burden (12 S-beats, 18 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779036498925",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.23,
+      "arrhythmia_burden_pct": 1.26,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 1.26% arrhythmia burden (7 S-beats, 13 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779037699941",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.77,
+      "arrhythmia_burden_pct": 1.13,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 87 bpm, NORMAL rhythm, 1.13% arrhythmia burden (6 S-beats, 13 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779040102280",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.55,
+      "arrhythmia_burden_pct": 0.35,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.35% arrhythmia burden (0 S-beats, 6 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779041302557",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 80.42,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779042503277",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.76,
+      "arrhythmia_burden_pct": 0.06,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 0.06% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779043703843",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.25,
+      "arrhythmia_burden_pct": 0.06,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 0.06% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779046104713",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.78,
+      "arrhythmia_burden_pct": 0.28,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.28% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779047305388",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.98,
+      "arrhythmia_burden_pct": 0.29,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 0.29% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779048506262",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.07,
+      "arrhythmia_burden_pct": 0.72,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 0.72% arrhythmia burden (1 S-beats, 11 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779049706869",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.4,
+      "arrhythmia_burden_pct": 2.13,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 2.13% arrhythmia burden (2 S-beats, 26 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779052107250",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.7,
+      "arrhythmia_burden_pct": 10.73,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 10.73% arrhythmia burden (0 S-beats, 130 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779053308572",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 83.89,
+      "arrhythmia_burden_pct": 0.06,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 0.06% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779054509140",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 84.87,
+      "arrhythmia_burden_pct": 0.12,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 0.12% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779055709275",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.62,
+      "arrhythmia_burden_pct": 0.06,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 0.06% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779058110393",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.08,
+      "arrhythmia_burden_pct": 0.29,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 0.29% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779059310953",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.81,
+      "arrhythmia_burden_pct": 0.31,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 87 bpm, NORMAL rhythm, 0.31% arrhythmia burden (2 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779060513317",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.62,
+      "arrhythmia_burden_pct": 0.19,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 0.19% arrhythmia burden (2 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779061713912",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 77.59,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 78 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779064115070",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 77.66,
+      "arrhythmia_burden_pct": 3.27,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 78 bpm, NORMAL rhythm, 3.27% arrhythmia burden (2 S-beats, 45 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779065315306",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 77.18,
+      "arrhythmia_burden_pct": 2.85,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 77 bpm, NORMAL rhythm, 2.85% arrhythmia burden (1 S-beats, 39 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779066515917",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 83.94,
+      "arrhythmia_burden_pct": 1.9,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 1.90% arrhythmia burden (0 S-beats, 20 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779067716299",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.41,
+      "arrhythmia_burden_pct": 0.99,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 0.99% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779071434384",
+      "status": "LOW_QUALITY_UNCERTAIN",
+      "alert_level": null,
+      "recommended_action": null,
+      "heart_rate_mean": 109.67,
+      "arrhythmia_burden_pct": 6.83,
+      "quality_label": "POOR",
+      "overall_clinical_summary": "HR 110 bpm, TACHYCARDIC rhythm, 6.83% arrhythmia burden (4 S-beats, 13 V-beats), POOR signal quality, MedGemma skipped (POOR signal quality)."
+    },
+    {
+      "segment": "1779072634673",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.42,
+      "arrhythmia_burden_pct": 14.18,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, IRREGULAR rhythm, 14.18% arrhythmia burden (10 S-beats, 49 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779073835061",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 95.12,
+      "arrhythmia_burden_pct": 4.31,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 95 bpm, IRREGULAR rhythm, 4.31% arrhythmia burden (1 S-beats, 4 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779075035739",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.62,
+      "arrhythmia_burden_pct": 1.48,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 97 bpm, NORMAL rhythm, 1.48% arrhythmia burden (0 S-beats, 4 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779078386694",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.31,
+      "arrhythmia_burden_pct": 0.68,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.68% arrhythmia burden (3 S-beats, 9 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779079586971",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.82,
+      "arrhythmia_burden_pct": 0.35,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 87 bpm, NORMAL rhythm, 0.35% arrhythmia burden (0 S-beats, 6 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779080787531",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.53,
+      "arrhythmia_burden_pct": 0.6,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 0.60% arrhythmia burden (0 S-beats, 9 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779087460954",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.61,
+      "arrhythmia_burden_pct": 0.45,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 0.45% arrhythmia burden (1 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779089861840",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.0,
+      "arrhythmia_burden_pct": 0.45,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.45% arrhythmia burden (0 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779091062189",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 100.22,
+      "arrhythmia_burden_pct": 0.27,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 100 bpm, TACHYCARDIC rhythm, 0.27% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779092263257",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 103.27,
+      "arrhythmia_burden_pct": 0.14,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 103 bpm, TACHYCARDIC rhythm, 0.14% arrhythmia burden (0 S-beats, 2 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779093464409",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 95.47,
+      "arrhythmia_burden_pct": 0.43,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 95 bpm, NORMAL rhythm, 0.43% arrhythmia burden (0 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779095865255",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 99.81,
+      "arrhythmia_burden_pct": 0.31,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 100 bpm, NORMAL rhythm, 0.31% arrhythmia burden (0 S-beats, 6 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779097065821",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.42,
+      "arrhythmia_burden_pct": 0.69,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 96 bpm, NORMAL rhythm, 0.69% arrhythmia burden (3 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779098267419",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 97.53,
+      "arrhythmia_burden_pct": 0.63,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 98 bpm, NORMAL rhythm, 0.63% arrhythmia burden (2 S-beats, 8 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779099467552",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 97.73,
+      "arrhythmia_burden_pct": 0.36,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 98 bpm, NORMAL rhythm, 0.36% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779101868570",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.93,
+      "arrhythmia_burden_pct": 0.93,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.93% arrhythmia burden (2 S-beats, 14 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779103069427",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.75,
+      "arrhythmia_burden_pct": 0.27,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 0.27% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779104269743",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.11,
+      "arrhythmia_burden_pct": 1.53,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 96 bpm, NORMAL rhythm, 1.53% arrhythmia burden (1 S-beats, 14 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779105470253",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.52,
+      "arrhythmia_burden_pct": 0.38,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 95 bpm, NORMAL rhythm, 0.38% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779118312820",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 84.35,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779119513361",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 100.49,
+      "arrhythmia_burden_pct": 0.15,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 100 bpm, TACHYCARDIC rhythm, 0.15% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779120713932",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.31,
+      "arrhythmia_burden_pct": 0.33,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 94 bpm, NORMAL rhythm, 0.33% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779121914957",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 96.03,
+      "arrhythmia_burden_pct": 13.71,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 96 bpm, NORMAL rhythm, 13.71% arrhythmia burden (14 S-beats, 178 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779124316847",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.67,
+      "arrhythmia_burden_pct": 0.65,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.65% arrhythmia burden (1 S-beats, 10 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779125517257",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.93,
+      "arrhythmia_burden_pct": 0.81,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 0.81% arrhythmia burden (1 S-beats, 13 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779126717678",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.01,
+      "arrhythmia_burden_pct": 0.58,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 0.58% arrhythmia burden (3 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779127918228",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.59,
+      "arrhythmia_burden_pct": 1.13,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 1.13% arrhythmia burden (3 S-beats, 15 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779130318933",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.97,
+      "arrhythmia_burden_pct": 0.27,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.27% arrhythmia burden (0 S-beats, 4 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779151981399",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 87.12,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 87 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779153765659",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.11,
+      "arrhythmia_burden_pct": 0.46,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 79 bpm, NORMAL rhythm, 0.46% arrhythmia burden (2 S-beats, 5 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779154966348",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 80.38,
+      "arrhythmia_burden_pct": 0.34,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 0.34% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779161832941",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 81.43,
+      "arrhythmia_burden_pct": 0.79,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 81 bpm, NORMAL rhythm, 0.79% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779163035752",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 83.56,
+      "arrhythmia_burden_pct": 0.09,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 0.09% arrhythmia burden (1 S-beats, 0 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779164236138",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 84.62,
+      "arrhythmia_burden_pct": 0.42,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 0.42% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779165436260",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.75,
+      "arrhythmia_burden_pct": 0.35,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 87 bpm, NORMAL rhythm, 0.35% arrhythmia burden (0 S-beats, 4 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779167837114",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.0,
+      "arrhythmia_burden_pct": 0.17,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 0.17% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779169037711",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 93.07,
+      "arrhythmia_burden_pct": 9.07,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 9.07% arrhythmia burden (13 S-beats, 70 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779170238710",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.6,
+      "arrhythmia_burden_pct": 0.44,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.44% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779171440012",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 85.29,
+      "arrhythmia_burden_pct": 0.42,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 0.42% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779173841435",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 83.96,
+      "arrhythmia_burden_pct": 0.32,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 0.32% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779175041849",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.77,
+      "arrhythmia_burden_pct": 0.12,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 0.12% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779176242284",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.46,
+      "arrhythmia_burden_pct": 0.37,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 0.37% arrhythmia burden (0 S-beats, 6 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779177443284",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.47,
+      "arrhythmia_burden_pct": 0.4,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 0.40% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779180449834",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 107.98,
+      "arrhythmia_burden_pct": 0.34,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 108 bpm, TACHYCARDIC rhythm, 0.34% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779181650777",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 111.75,
+      "arrhythmia_burden_pct": 1.53,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 112 bpm, TACHYCARDIC rhythm, 1.53% arrhythmia burden (2 S-beats, 3 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779182851084",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 100.64,
+      "arrhythmia_burden_pct": 0.3,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 101 bpm, TACHYCARDIC rhythm, 0.30% arrhythmia burden (0 S-beats, 6 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779184051982",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.9,
+      "arrhythmia_burden_pct": 0.11,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 95 bpm, NORMAL rhythm, 0.11% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779186454620",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 102.2,
+      "arrhythmia_burden_pct": 0.35,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 102 bpm, TACHYCARDIC rhythm, 0.35% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779187654694",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.65,
+      "arrhythmia_burden_pct": 0.05,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 105 bpm, TACHYCARDIC rhythm, 0.05% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779188855012",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 100.32,
+      "arrhythmia_burden_pct": 0.21,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 100 bpm, TACHYCARDIC rhythm, 0.21% arrhythmia burden (0 S-beats, 4 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779190055755",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 101.11,
+      "arrhythmia_burden_pct": 0.35,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 101 bpm, TACHYCARDIC rhythm, 0.35% arrhythmia burden (0 S-beats, 7 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779192456847",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 105.36,
+      "arrhythmia_burden_pct": 0.35,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 105 bpm, TACHYCARDIC rhythm, 0.35% arrhythmia burden (0 S-beats, 5 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779193915117",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 105.84,
+      "arrhythmia_burden_pct": 0.67,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 106 bpm, TACHYCARDIC rhythm, 0.67% arrhythmia burden (0 S-beats, 13 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779195219779",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 108.44,
+      "arrhythmia_burden_pct": 0.43,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 108 bpm, TACHYCARDIC rhythm, 0.43% arrhythmia burden (0 S-beats, 9 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779196421393",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.82,
+      "arrhythmia_burden_pct": 1.59,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 105 bpm, TACHYCARDIC rhythm, 1.59% arrhythmia burden (0 S-beats, 2 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779199771324",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.75,
+      "arrhythmia_burden_pct": 0.27,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 95 bpm, NORMAL rhythm, 0.27% arrhythmia burden (0 S-beats, 5 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779200972082",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 97.77,
+      "arrhythmia_burden_pct": 0.21,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 98 bpm, NORMAL rhythm, 0.21% arrhythmia burden (0 S-beats, 4 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779202172310",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 94.81,
+      "arrhythmia_burden_pct": 0.38,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 95 bpm, NORMAL rhythm, 0.38% arrhythmia burden (0 S-beats, 7 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779203373332",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.99,
+      "arrhythmia_burden_pct": 0.23,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.23% arrhythmia burden (1 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779205774162",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 99.59,
+      "arrhythmia_burden_pct": 0.05,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 100 bpm, NORMAL rhythm, 0.05% arrhythmia burden (0 S-beats, 1 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779206975339",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.86,
+      "arrhythmia_burden_pct": 0.45,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 92 bpm, NORMAL rhythm, 0.45% arrhythmia burden (1 S-beats, 7 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779208175936",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 92.86,
+      "arrhythmia_burden_pct": 0.45,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 93 bpm, NORMAL rhythm, 0.45% arrhythmia burden (0 S-beats, 6 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779209392427",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 99.81,
+      "arrhythmia_burden_pct": 1.58,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 100 bpm, NORMAL rhythm, 1.58% arrhythmia burden (0 S-beats, 15 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779211793981",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 89.42,
+      "arrhythmia_burden_pct": 0.17,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 89 bpm, NORMAL rhythm, 0.17% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779212994682",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 90.4,
+      "arrhythmia_burden_pct": 1.11,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 90 bpm, NORMAL rhythm, 1.11% arrhythmia burden (1 S-beats, 17 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779214194937",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.81,
+      "arrhythmia_burden_pct": 0.3,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 87 bpm, NORMAL rhythm, 0.30% arrhythmia burden (1 S-beats, 4 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779215395087",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 84.91,
+      "arrhythmia_burden_pct": 0.48,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 85 bpm, NORMAL rhythm, 0.48% arrhythmia burden (2 S-beats, 6 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779217795925",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 80.91,
+      "arrhythmia_burden_pct": 0.64,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 81 bpm, NORMAL rhythm, 0.64% arrhythmia burden (2 S-beats, 8 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779218996641",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.55,
+      "arrhythmia_burden_pct": 0.45,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 80 bpm, NORMAL rhythm, 0.45% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779220197069",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 77.78,
+      "arrhythmia_burden_pct": 0.07,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 78 bpm, NORMAL rhythm, 0.07% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779221397329",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 79.47,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 79 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779223797743",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 74.17,
+      "arrhythmia_burden_pct": 0.21,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 74 bpm, NORMAL rhythm, 0.21% arrhythmia burden (1 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779224998648",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 78.96,
+      "arrhythmia_burden_pct": 0.2,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 79 bpm, NORMAL rhythm, 0.20% arrhythmia burden (0 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779226199053",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 76.1,
+      "arrhythmia_burden_pct": 0.1,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 76 bpm, NORMAL rhythm, 0.10% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779227399315",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 67.96,
+      "arrhythmia_burden_pct": 0.07,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 68 bpm, NORMAL rhythm, 0.07% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779229800566",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 71.04,
+      "arrhythmia_burden_pct": 6.74,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 71 bpm, NORMAL rhythm, 6.74% arrhythmia burden (0 S-beats, 39 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779231001146",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 71.06,
+      "arrhythmia_burden_pct": 0.45,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 71 bpm, NORMAL rhythm, 0.45% arrhythmia burden (2 S-beats, 4 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779232201403",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 73.55,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 74 bpm, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779233402291",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 71.2,
+      "arrhythmia_burden_pct": 0.21,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 71 bpm, NORMAL rhythm, 0.21% arrhythmia burden (1 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779235803349",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 70.64,
+      "arrhythmia_burden_pct": 1.26,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 71 bpm, NORMAL rhythm, 1.26% arrhythmia burden (0 S-beats, 15 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779237003991",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 76.53,
+      "arrhythmia_burden_pct": 0.34,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 77 bpm, NORMAL rhythm, 0.34% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779238205619",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 71.27,
+      "arrhythmia_burden_pct": 0.29,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 71 bpm, NORMAL rhythm, 0.29% arrhythmia burden (1 S-beats, 3 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779239425221",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 66.25,
+      "arrhythmia_burden_pct": 0.08,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 66 bpm, NORMAL rhythm, 0.08% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779241826420",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 83.61,
+      "arrhythmia_burden_pct": 0.73,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 84 bpm, NORMAL rhythm, 0.73% arrhythmia burden (1 S-beats, 8 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779243028960",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 86.01,
+      "arrhythmia_burden_pct": 0.16,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 86 bpm, NORMAL rhythm, 0.16% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779244229011",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 88.28,
+      "arrhythmia_burden_pct": 0.71,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 88 bpm, NORMAL rhythm, 0.71% arrhythmia burden (1 S-beats, 11 V-beats), FAIR signal quality, NEWS2=0, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779245430024",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 91.14,
+      "arrhythmia_burden_pct": 0.39,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 91 bpm, NORMAL rhythm, 0.39% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779248453059",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 104.24,
+      "arrhythmia_burden_pct": 0.31,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 104 bpm, TACHYCARDIC rhythm, 0.31% arrhythmia burden (0 S-beats, 5 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779249653625",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 110.66,
+      "arrhythmia_burden_pct": 0.32,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 111 bpm, TACHYCARDIC rhythm, 0.32% arrhythmia burden (0 S-beats, 7 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779250854341",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 109.98,
+      "arrhythmia_burden_pct": 0.47,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 110 bpm, TACHYCARDIC rhythm, 0.47% arrhythmia burden (1 S-beats, 9 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779252054904",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 112.65,
+      "arrhythmia_burden_pct": 0.59,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 113 bpm, TACHYCARDIC rhythm, 0.59% arrhythmia burden (3 S-beats, 10 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779254457082",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 113.89,
+      "arrhythmia_burden_pct": 0.27,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 114 bpm, TACHYCARDIC rhythm, 0.27% arrhythmia burden (0 S-beats, 6 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779255658146",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 114.37,
+      "arrhythmia_burden_pct": 0.09,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 114 bpm, TACHYCARDIC rhythm, 0.09% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779256858781",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 109.32,
+      "arrhythmia_burden_pct": 0.87,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 109 bpm, TACHYCARDIC rhythm, 0.87% arrhythmia burden (0 S-beats, 18 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779258059848",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 102.63,
+      "arrhythmia_burden_pct": 0.1,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 103 bpm, TACHYCARDIC rhythm, 0.10% arrhythmia burden (0 S-beats, 2 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779260461439",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 101.74,
+      "arrhythmia_burden_pct": 0.05,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 102 bpm, TACHYCARDIC rhythm, 0.05% arrhythmia burden (0 S-beats, 1 V-beats), GOOD signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779261661523",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 106.41,
+      "arrhythmia_burden_pct": 0.19,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 106 bpm, TACHYCARDIC rhythm, 0.19% arrhythmia burden (0 S-beats, 4 V-beats), FAIR signal quality, NEWS2=1, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779262862250",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 125.51,
+      "arrhythmia_burden_pct": 0.12,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 126 bpm, TACHYCARDIC rhythm, 0.12% arrhythmia burden (0 S-beats, 3 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779264062357",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 117.08,
+      "arrhythmia_burden_pct": 0.0,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 117 bpm, TACHYCARDIC rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779266463197",
+      "status": "SUCCESS",
+      "alert_level": "CRITICAL",
+      "recommended_action": "immediate_response",
+      "heart_rate_mean": 132.43,
+      "arrhythmia_burden_pct": 0.04,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 132 bpm, TACHYCARDIC rhythm, 0.04% arrhythmia burden (0 S-beats, 1 V-beats), GOOD signal quality, NEWS2=3, alert level CRITICAL \u2014 immediate response recommended."
+    },
+    {
+      "segment": "1779267663483",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 123.29,
+      "arrhythmia_burden_pct": 0.08,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 123 bpm, TACHYCARDIC rhythm, 0.08% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779268864202",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 122.66,
+      "arrhythmia_burden_pct": 0.08,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 123 bpm, TACHYCARDIC rhythm, 0.08% arrhythmia burden (0 S-beats, 2 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779270064625",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 126.86,
+      "arrhythmia_burden_pct": 0.63,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 127 bpm, TACHYCARDIC rhythm, 0.63% arrhythmia burden (0 S-beats, 15 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779275072671",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 113.14,
+      "arrhythmia_burden_pct": 0.1,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 113 bpm, TACHYCARDIC rhythm, 0.10% arrhythmia burden (0 S-beats, 2 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779276273961",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 110.44,
+      "arrhythmia_burden_pct": 0.18,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 110 bpm, TACHYCARDIC rhythm, 0.18% arrhythmia burden (0 S-beats, 4 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779277474055",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 110.74,
+      "arrhythmia_burden_pct": 0.19,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 111 bpm, TACHYCARDIC rhythm, 0.19% arrhythmia burden (1 S-beats, 3 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779278674137",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 112.64,
+      "arrhythmia_burden_pct": 0.09,
+      "quality_label": "FAIR",
+      "overall_clinical_summary": "HR 113 bpm, TACHYCARDIC rhythm, 0.09% arrhythmia burden (0 S-beats, 1 V-beats), FAIR signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779281075659",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 112.92,
+      "arrhythmia_burden_pct": 0.04,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 113 bpm, TACHYCARDIC rhythm, 0.04% arrhythmia burden (0 S-beats, 1 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779282275840",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 115.39,
+      "arrhythmia_burden_pct": 0.24,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 115 bpm, TACHYCARDIC rhythm, 0.24% arrhythmia burden (0 S-beats, 5 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779283476428",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 116.46,
+      "arrhythmia_burden_pct": 0.31,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 116 bpm, TACHYCARDIC rhythm, 0.31% arrhythmia burden (0 S-beats, 7 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    },
+    {
+      "segment": "1779284677141",
+      "status": "SUCCESS",
+      "alert_level": "NORMAL",
+      "recommended_action": "observation",
+      "heart_rate_mean": 128.84,
+      "arrhythmia_burden_pct": 0.2,
+      "quality_label": "GOOD",
+      "overall_clinical_summary": "HR 129 bpm, TACHYCARDIC rhythm, 0.20% arrhythmia burden (0 S-beats, 5 V-beats), GOOD signal quality, NEWS2=2, alert level NORMAL \u2014 observation recommended."
+    }
+  ],
+  "disclaimer": "CLINICAL DECISION SUPPORT ONLY \u2014 ECG PATCH INTEGRATION. SBP, DBP, and SpO2 are UNAVAILABLE from this ECG-only patch recording; physiologically normal sentinel values (SBP 120 mmHg, DBP 80 mmHg, SpO2 98 %) were substituted so the MedGemma NEWS2 engine could run. NEWS2 sub-scores for those parameters therefore reflect the assumed normal and do NOT indicate the patient's true haemodynamic or oxygenation status. Full bedside vital-sign monitoring is required for a complete assessment. All outputs must be reviewed by a qualified clinician before any clinical action."
+}

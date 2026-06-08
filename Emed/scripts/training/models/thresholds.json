@@ -1,0 +1,14 @@
+{
+  "class_names": [
+    "N",
+    "S",
+    "V"
+  ],
+  "thresholds": [
+    0.47499999999999987,
+    0.19999999999999998,
+    0.29999999999999993
+  ],
+  "description": "Per-class decision thresholds optimised for minority-class recall. Used by predict_patch_ecg.py when --use_thresholds flag is set.",
+  "s_precision_threshold": 0.223
+}

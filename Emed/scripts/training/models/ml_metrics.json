@@ -1,0 +1,68 @@
+{
+  "model_type": "both",
+  "calibrated": false,
+  "rr_features_used": true,
+  "n_waveform_features": 41,
+  "n_total_features": 47,
+  "databases_used": [
+    "mitbih",
+    "icentia"
+  ],
+  "split_strategy": "patient_wise_stratified",
+  "accuracy_default": 0.7837,
+  "macro_f1_default": 0.6679,
+  "accuracy_optimised": 0.8158,
+  "macro_f1_optimised": 0.7512,
+  "weighted_f1_optimised": 0.7955,
+  "per_class_metrics": {
+    "N": {
+      "support": 4398,
+      "precision": 0.7921,
+      "recall": 0.9575,
+      "f1": 0.867
+    },
+    "S": {
+      "support": 1632,
+      "precision": 0.7955,
+      "recall": 0.367,
+      "f1": 0.5023
+    },
+    "V": {
+      "support": 1848,
+      "precision": 0.8939,
+      "recall": 0.875,
+      "f1": 0.8843
+    }
+  },
+  "optimised_thresholds": [
+    0.47499999999999987,
+    0.19999999999999998,
+    0.29999999999999993
+  ],
+  "train_beats": 22137,
+  "val_beats": 4691,
+  "test_beats": 7878,
+  "class_names": [
+    "N",
+    "S",
+    "V"
+  ],
+  "confusion_matrix": [
+    [
+      4211,
+      105,
+      82
+    ],
+    [
+      923,
+      599,
+      110
+    ],
+    [
+      182,
+      49,
+      1617
+    ]
+  ],
+  "note": "Model trained on MIT-BIH + INCART. Performance on wearable patch ECG may differ due to device, placement, and noise differences."
+}

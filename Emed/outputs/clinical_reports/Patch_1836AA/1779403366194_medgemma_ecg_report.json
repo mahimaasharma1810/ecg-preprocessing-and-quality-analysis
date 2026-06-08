@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-06-08T03:18:51.154660+00:00",
+  "patient_id": "Patch_1836AA",
+  "segment_dir": "/ssd_scratch/mahimakopalley/Emed/RESULTS/Patch_1836AA/1779403366194",
+  "ecg_summary": {
+    "heart_rate_mean": null,
+    "heart_rate_min": null,
+    "heart_rate_max": null,
+    "hrv_sdnn_ms": null,
+    "hrv_rmssd_ms": null,
+    "hrv_pnn50_pct": null,
+    "tachycardia_flag": false,
+    "bradycardia_flag": false,
+    "arrhythmia_screening": "LOW_QUALITY_UNCERTAIN",
+    "irregular_rr_flag": false
+  },
+  "ecg_quality": {
+    "quality_score": 45.2,
+    "quality_label": "POOR",
+    "dominant_noise_type": "DISCONNECTED",
+    "flatline_pct": 29.45,
+    "hf_noise_ratio": 0.0334,
+    "rr_outlier_pct": 100.0
+  },
+  "ecg_arrhythmia": {
+    "screening_result": "SUPPRESSED_UNRELIABLE",
+    "arrhythmia_burden_pct": 0.0,
+    "dominant_class": "N",
+    "V_count": 0,
+    "S_count": 0,
+    "N_count": 2,
+    "recording_reliability": "UNRELIABLE",
+    "model_confidence": "NONE",
+    "mean_model_confidence": 0.963,
+    "flags_triggered": [],
+    "total_beats_analyzed": 2
+  },
+  "ecg_additional_context": "SOURCE: ECG-only wearable patch recording.\nSBP / DBP / SpO2 are UNAVAILABLE \u2014 normal sentinel values used for NEWS2.\n\nArrhythmia burden:          0.0 %\nDominant beat class:        N\nVentricular (V) beat count: 0\nSupraventricular (S) count: 0\nRecording reliability:      UNRELIABLE\nECG screening result:       SUPPRESSED_UNRELIABLE\nMean model confidence:      0.963\nArrhythmia flags:           none\n\nSignal quality:             POOR  (score: 45.2)\nDominant noise type:        DISCONNECTED",
+  "vitals_sent_to_medgemma": {
+    "heart_rate": null,
+    "systolic_bp": {
+      "value": 120.0,
+      "note": "SENTINEL \u2014 SBP unavailable from ECG-only patch. Normal value substituted. NEWS2 SBP sub-score reflects assumed normal, NOT patient's actual blood pressure."
+    },
+    "diastolic_bp": {
+      "value": 80.0,
+      "note": "SENTINEL \u2014 DBP unavailable from ECG-only patch. Normal value substituted."
+    },
+    "spo2": {
+      "value": 98.0,
+      "note": "SENTINEL \u2014 SpO2 unavailable from ECG-only patch. Normal value substituted. NEWS2 SpO2 sub-score reflects assumed normal, NOT patient's actual oxygen saturation."
+    }
+  },
+  "medgemma_assessment": {
+    "status": "LOW_QUALITY_UNCERTAIN",
+    "reason": "Signal quality label is POOR. MedGemma call was skipped to avoid acting on unreliable data. Re-record with improved electrode contact and reduced motion artifact, then re-run the pipeline.",
+    "alert_level": null,
+    "recommended_action": null,
+    "reasoning_summary": null,
+    "contributing_factors": null,
+    "news2": null,
+    "qsofa": null
+  },
+  "disclaimer": "CLINICAL DECISION SUPPORT ONLY \u2014 ECG PATCH INTEGRATION. SBP, DBP, and SpO2 are UNAVAILABLE from this ECG-only patch recording; physiologically normal sentinel values (SBP 120 mmHg, DBP 80 mmHg, SpO2 98 %) were substituted so the MedGemma NEWS2 engine could run. NEWS2 sub-scores for those parameters therefore reflect the assumed normal and do NOT indicate the patient's true haemodynamic or oxygenation status. Full bedside vital-sign monitoring is required for a complete assessment. All outputs must be reviewed by a qualified clinician before any clinical action.",
+  "overall_clinical_summary": "HR unknown, NORMAL rhythm, 0.00% arrhythmia burden (0 S-beats, 0 V-beats), POOR signal quality, MedGemma skipped (POOR signal quality)."
+}

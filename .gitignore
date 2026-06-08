@@ -1,0 +1,43 @@
+# Data and large datasets (not committed — too large / patient data)
+Emed/DATA/
+Emed/RESULTS/
+Emed/scripts/training/data/
+
+# Python environments
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Secrets
+.env
+*.key
+
+# Runtime / generated
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.pid
+logs/
+
+# Large model files (use LFS if needed)
+*.gguf
+medgemma-4-bit-model/
+mimic-iii-clinical-database-demo-1.4/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+CLAUDE.md
